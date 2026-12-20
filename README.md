@@ -1,6 +1,8 @@
 # Interview Protocol Doctor
 
 > 在访谈开始之前，给你的访谈提纲做一次系统体检：逐条诊断主问题与追问的提问缺陷，核查研究问题（RQ）覆盖矩阵，估算访谈时长，并生成可直接参考写入论文方法论的核查记录。
+>
+> **在线体验（免安装）**：https://interview-protocol-doctor.streamlit.app/
 
 一个面向**质性研究**的轻量工具。核心分析层（`cli.py` + `src/`）只用 **Python 标准库**，零外部依赖、clone 下来即可运行；Streamlit 网页界面为可选交互增强。支持**中英双语**访谈提纲与**多学科术语包**。
 
@@ -85,7 +87,11 @@ python cli.py my_protocol.txt --custom-rules custom_rules.json --outdir output
 python cli.py examples/student_interview_zh_revised.txt --fail-under 85
 ```
 
-### 网页界面（可选）
+### 网页界面（在线体验 / 本地运行）
+
+- **在线免安装体验**：直接打开 https://interview-protocol-doctor.streamlit.app/
+- **Windows 一键启动**：下载项目后直接双击根目录下的 `start.bat`（首次运行自动创建虚拟环境并通过清华/阿里云国内镜像安装依赖，完成后自动打开浏览器）
+- **手动命令行启动**：
 
 ```bash
 pip install -r requirements.txt
@@ -158,6 +164,9 @@ RQ2 课堂反馈如何影响学习动机
 
 ```text
 interview-protocol-doctor/
+├── .streamlit/
+│   └── config.toml                         # Streamlit 温润学术纸感主题配置
+├── start.bat                               # Windows 一键启动脚本（自动建环境 + 国内镜像安装）
 ├── cli.py                                  # 命令行入口（零依赖）
 ├── app.py                                  # Streamlit 网页界面（可选）
 ├── src/
