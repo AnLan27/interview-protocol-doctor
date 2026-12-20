@@ -1,0 +1,3 @@
+# 核心诊断层（cli.py + src/）不需要任何依赖，Python 3.9+ 即可运行。
+# 仅网页界面 app.py 需要 Streamlit：
+streamlit>=1.30.0
